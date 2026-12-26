@@ -3,7 +3,7 @@
 A command-line Python tool that rates how strong a password is and generates
 secure random passwords. Check any password and get a score out of 100 with
 tips to improve it, or generate a new one with the length and character types
-you choose. Built for Task 7 of the Ascent Labs Python Programming Internship.
+you choose.
 
 ## Features
 - Strength score out of 100 with a rating from Very Weak to Very Strong
